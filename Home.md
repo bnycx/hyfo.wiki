@@ -1,16 +1,3 @@
-
----
-title: "hyfo Easy Start"
-author: "Yuanchao Xu"
-date: "`r Sys.Date()`"
-output: 
-  rmarkdown::html_vignette
-
-vignette: >
-  %\VignetteIndexEntry{hyfo easy start}
-  %\VignetteEngine{knitr::rmarkdown}
-  %\VignetteEncoding{ASCII}
----
 # hyfo 
 
 #### is designed for hydrology and forecasting anaylasis, containing a number of tools including data extration, data processing and data visulization. There are two main parts in the package, as well as in this mannual:
